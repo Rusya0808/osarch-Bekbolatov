@@ -1,0 +1,15 @@
+Memory Pressure Test Results (Ubuntu Server 26.04.1 LTS, Linux 7.0.0-42-generic)
+
+1. BEFORE LOAD (free -h):
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       387Mi       813Mi       1.1Mi       588Mi       1.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+2. TRIGGER:
+Ran Python allocation loop in python3 to exhaust available memory.
+
+3. OOM KILLER EVENT (kernel log):
+[ 1141.289161] Out of memory: Killed process 2253 (python3) total-vm:3505868kB, anon-rss:1409248kB, file-rss:2388kB, oom_score_adj:0
+
+4. AFTER TERMINATION:
+Process 2253 (python3) was terminated by the Linux OOM killer; memory was reclaimed and the system remained responsive.

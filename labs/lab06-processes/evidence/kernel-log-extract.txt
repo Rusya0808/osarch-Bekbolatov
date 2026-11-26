@@ -1,0 +1,3 @@
+[Thu Nov 26 18:38:39 2026] python3 invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=0
+[Thu Nov 26 18:38:39 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-1.scope,task=python3,pid=2253,uid=1000
+[Thu Nov 26 18:38:39 2026] Out of memory: Killed process 2253 (python3) total-vm:3505868kB, anon-rss:1409248kB, file-rss:2388kB, oom_score_adj:0
