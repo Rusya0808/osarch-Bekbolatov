@@ -1,1 +1,121 @@
-ввваа
+===== #01 ===== 
+C:\dojo
+===== #02 ===== 
+lab02-win11
+lab02-win11\rusya
+===== #03 ===== 
+A subdirectory or file C:\dojo\logs\old already exists.
+Error occurred while processing: C:\dojo\logs\old.
+A subdirectory or file C:\dojo\backup already exists.
+Error occurred while processing: C:\dojo\backup.
+===== #04 ===== 
+dojo started
+19:23:31.44
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4 Address. . . . . . . . . . . : 192.168.8.50(Preferred) 
+   Default Gateway . . . . . . . . . : fe80::cbb3:c833:baa4:308a%14
+   DNS Servers . . . . . . . . . . . : 192.168.8.1
+===== #07 ===== 
+147
+===== #08 ===== 
+
+Notepad.exe                   4916 Console                    1     77,572 K
+SUCCESS: The process with PID 4916 has been terminated. 
+===== #09 ===== 
+ Volume in drive C is Windows
+ Volume Serial Number is CE50-B564
+
+ Directory of C:\dojo
+
+11/29/2026  07:45 PM            11,546 procs.txt
+               1 File(s)         11,546 bytes
+               0 Dir(s)  55,534,854,144 bytes free
+===== #10 ===== 
+        1 file(s) copied.
+===== #11 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #12 ===== 
+2026-11-29 10:10:1 ERROR Failed to connect to database
+2026-11-29 10:10:2 ERROR Failed to connect to database
+2026-11-29 10:10:3 ERROR Failed to connect to database
+2026-11-29 10:10:4 ERROR Failed to connect to database
+2026-11-29 10:10:5 ERROR Failed to connect to database
+2026-11-29 10:10:6 ERROR Failed to connect to database
+2026-11-29 10:10:7 ERROR Failed to connect to database
+===== #13 ===== 
+
+---------- C:\DOJO\LOGS\APP.LOG: 30
+
+---------- C:\DOJO\LOGS\APP.LOG: 4
+
+---------- C:\DOJO\LOGS\APP.LOG: 7
+===== #14 ===== 
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+===== #15 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       564
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       4804
+  TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       7984
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       836
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       692
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       1340
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       1944
+  TCP    0.0.0.0:49669          0.0.0.0:0              LISTENING       2688
+  TCP    0.0.0.0:49671          0.0.0.0:0              LISTENING       804
+  TCP    192.168.8.50:139       0.0.0.0:0              LISTENING       4
+  TCP    [::]:135               [::]:0                 LISTENING       564
+  TCP    [::]:445               [::]:0                 LISTENING       4
+  TCP    [::]:7680              [::]:0                 LISTENING       7984
+  TCP    [::]:49664             [::]:0                 LISTENING       836
+  TCP    [::]:49665             [::]:0                 LISTENING       692
+  TCP    [::]:49666             [::]:0                 LISTENING       1340
+  TCP    [::]:49667             [::]:0                 LISTENING       1944
+  TCP    [::]:49669             [::]:0                 LISTENING       2688
+  TCP    [::]:49671             [::]:0                 LISTENING       804
+  TCP    [::1]:42050            [::]:0                 LISTENING       8036
+===== #16 ===== 
+C:\dojo\backup\app.log
+C:\dojo\logs\app.log
+===== #17 ===== 
+1 file(s) moved. 
+===== #18 ===== 
+Folder PATH listing for volume Windows
+Volume serial number is CE50-B564
+C:\DOJO
+|   notes.txt
+|   procs.txt
+|   scores.txt
+|   
++---backup
++---evidence
+|       output-all-challenges.txt
+|       
+\---logs
+    |   app.log
+    |   
+    \---old
+            app.log
+            
+===== #19 ===== 
+OS Name:                       Microsoft Windows 11 Enterprise Evaluation
+OS Version:                    10.0.26300 N/A Build 26300
+===== #20 ===== 
+backup
+evidence
+logs
+notes.txt
+scores.txt
