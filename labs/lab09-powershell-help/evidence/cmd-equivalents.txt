@@ -1,0 +1,240 @@
+=== Q1: stop a service === 
+The syntax of this command is:
+
+NET STOP
+service
+
+NET STOP stops Windows services.
+
+Stopping a service cancels any network connections the service is
+using. Also, some services are dependent on others. Stopping one
+service can stop others.
+
+Some services cannot be stopped.
+
+service   May be one of the following services:
+   BROWSER
+   DHCP CLIENT
+   FILE REPLICATION
+   NETLOGON
+   REMOTE ACCESS CONNECTION MANAGER
+   ROUTING AND REMOTE ACCESS
+   SCHEDULE
+   SERVER
+   SPOOLER
+   TCP/IP NETBIOS HELPER
+   UPS
+   WORKSTATION
+
+NET STOP can also stop services not provided with Windows.
+
+NET HELP command | MORE displays Help one screen at a time.
+
+ERROR:  Unrecognized command
+
+DESCRIPTION:
+        SC is a command line program used for communicating with the
+        Service Control Manager and services.
+USAGE:
+        sc <server> [command] [service name] <option1> <option2>...
+
+
+        The option <server> has the form "\\ServerName"
+        Further help on commands can be obtained by typing: "sc [command]"
+        Commands:
+          query-----------Queries the status for a service, or
+                          enumerates the status for types of services.
+          queryex---------Queries the extended status for a service, or
+                          enumerates the status for types of services.
+          start-----------Starts a service.
+          pause-----------Sends a PAUSE control request to a service.
+          interrogate-----Sends an INTERROGATE control request to a service.
+          continue--------Sends a CONTINUE control request to a service.
+          stop------------Sends a STOP request to a service.
+          config----------Changes the configuration of a service (persistent).
+          description-----Changes the description of a service.
+          failure---------Changes the actions taken by a service upon failure.
+          failureflag-----Changes the failure actions flag of a service.
+          sidtype---------Changes the service SID type of a service.
+          privs-----------Changes the required privileges of a service.
+          managedaccount--Changes the service to mark the service account 
+                          password as managed by LSA.
+          qc--------------Queries the configuration information for a service.
+          qdescription----Queries the description for a service.
+          qfailure--------Queries the actions taken by a service upon failure.
+          qfailureflag----Queries the failure actions flag of a service.
+          qsidtype--------Queries the service SID type of a service.
+          qprivs----------Queries the required privileges of a service.
+          qtriggerinfo----Queries the trigger parameters of a service.
+          qpreferrednode--Queries the preferred NUMA node of a service.
+          qmanagedaccount-Queries whether a services uses an account with a 
+                          password managed by LSA.
+          qprotection-----Queries the process protection level of a service.
+          quserservice----Queries for a local instance of a user service template.
+          delete----------Deletes a service (from the registry).
+          create----------Creates a service. (adds it to the registry).
+          control---------Sends a control to a service.
+          sdshow----------Displays a service's security descriptor.
+          sdset-----------Sets a service's security descriptor.
+          showsid---------Displays the service SID string corresponding to an arbitrary name.
+          triggerinfo-----Configures the trigger parameters of a service.
+          preferrednode---Sets the preferred NUMA node of a service.
+          GetDisplayName--Gets the DisplayName for a service.
+          GetKeyName------Gets the ServiceKeyName for a service.
+          EnumDepend------Enumerates Service Dependencies.
+
+        The following commands don't require a service name:
+        sc <server> <command> <option>
+          boot------------(ok | bad) Indicates whether the last boot should
+                          be saved as the last-known-good boot configuration
+          Lock------------Locks the Service Database
+          QueryLock-------Queries the LockStatus for the SCManager Database
+EXAMPLE:
+        sc start MyService
+
+
+QUERY and QUERYEX OPTIONS:
+        If the query command is followed by a service name, the status
+        for that service is returned.  Further options do not apply in
+        this case.  If the query command is followed by nothing or one of
+        the options listed below, the services are enumerated.
+    type=    Type of services to enumerate (driver, service, userservice, all)
+             (default = service)
+    state=   State of services to enumerate (inactive, all)
+             (default = active)
+    bufsize= The size (in bytes) of the enumeration buffer
+             (default = 4096)
+    ri=      The resume index number at which to begin the enumeration
+             (default = 0)
+    group=   Service group to enumerate
+             (default = all groups)
+
+SYNTAX EXAMPLES
+sc query                - Enumerates status for active services & drivers
+sc query eventlog       - Displays status for the eventlog service
+sc queryex eventlog     - Displays extended status for the eventlog service
+sc query type= driver   - Enumerates only active drivers
+sc query type= service  - Enumerates only Win32 services
+sc query state= all     - Enumerates all services & drivers
+sc query bufsize= 50    - Enumerates with a 50 byte buffer
+sc query ri= 14         - Enumerates with resume index = 14
+sc queryex group= ""    - Enumerates active services not in a group
+sc query type= interact - Enumerates all interactive services
+sc query type= driver group= NDIS     - Enumerates all NDIS drivers
+
+=== Q3: subfolders and depth === 
+Displays a list of files and subdirectories in a directory.
+
+DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]
+  [/O[[:]sortorder]] [/P] [/Q] [/R] [/S] [/T[[:]timefield]] [/W] [/X] [/4]
+
+  [drive:][path][filename]
+              Specifies drive, directory, and/or files to list.
+
+  /A          Displays files with specified attributes.
+  attributes   D  Directories                R  Read-only files
+               H  Hidden files               A  Files ready for archiving
+               S  System files               I  Not content indexed files
+               L  Reparse Points             O  Offline files
+               -  Prefix meaning not
+  /B          Uses bare format (no heading information or summary).
+  /C          Display the thousand separator in file sizes.  This is the
+              default.  Use /-C to disable display of separator.
+  /D          Same as wide but files are list sorted by column.
+  /L          Uses lowercase.
+  /N          New long list format where filenames are on the far right.
+  /O          List by files in sorted order.
+  sortorder    N  By name (alphabetic)       S  By size (smallest first)
+               E  By extension (alphabetic)  D  By date/time (oldest first)
+               G  Group directories first    -  Prefix to reverse order
+  /P          Pauses after each screenful of information.
+  /Q          Display the owner of the file.
+  /R          Display alternate data streams of the file.
+  /S          Displays files in specified directory and all subdirectories.
+  /T          Controls which time field displayed or used for sorting
+  timefield   C  Creation
+              A  Last Access
+              W  Last Written
+  /W          Uses wide list format.
+  /X          This displays the short names generated for non-8dot3 file
+              names.  The format is that of /N with the short name inserted
+              before the long name. If no short name is present, blanks are
+              displayed in its place.
+  /4          Displays four-digit years
+
+Switches may be preset in the DIRCMD environment variable.  Override
+preset switches by prefixing any switch with - (hyphen)--for example, /-W.
+=== Q9: top 5 processes by CPU === 
+
+TASKLIST [/S system [/U username [/P [password]]]]
+         [/M [module] | /SVC | /V] [/FI filter] [/FO format] [/NH]
+
+Description:
+    This tool displays a list of currently running processes on
+    either a local or remote machine.
+
+Parameter List:
+   /S     system           Specifies the remote system to connect to.
+
+   /U     [domain\]user    Specifies the user context under which
+                           the command should execute.
+
+   /P     [password]       Specifies the password for the given
+                           user context. Prompts for input if omitted.
+
+   /M     [module]         Lists all tasks currently using the given
+                           exe/dll name. If the module name is not
+                           specified all loaded modules are displayed.
+
+   /SVC                    Displays services hosted in each process.
+
+   /APPS                   Displays Store Apps and their associated processes.
+
+   /V                      Displays verbose task information.
+
+   /FI    filter           Displays a set of tasks that match a
+                           given criteria specified by the filter.
+
+   /FO    format           Specifies the output format.
+                           Valid values: "TABLE", "LIST", "CSV".
+
+   /NH                     Specifies that the "Column Header" should
+                           not be displayed in the output.
+                           Valid only for "TABLE" and "CSV" formats.
+
+   /?                      Displays this help message.
+
+Filters:
+    Filter Name     Valid Operators           Valid Value(s)
+    -----------     ---------------           --------------------------
+    STATUS          eq, ne                    RUNNING | SUSPENDED
+                                              NOT RESPONDING | UNKNOWN
+    IMAGENAME       eq, ne                    Image name
+    PID             eq, ne, gt, lt, ge, le    PID value
+    SESSION         eq, ne, gt, lt, ge, le    Session number
+    SESSIONNAME     eq, ne                    Session name
+    CPUTIME         eq, ne, gt, lt, ge, le    CPU time in the format
+                                              of hh:mm:ss.
+                                              hh - hours,
+                                              mm - minutes, ss - seconds
+    MEMUSAGE        eq, ne, gt, lt, ge, le    Memory usage in KB
+    USERNAME        eq, ne                    User name in [domain\]user
+                                              format
+    SERVICES        eq, ne                    Service name
+    WINDOWTITLE     eq, ne                    Window title
+    MODULES         eq, ne                    DLL name
+
+NOTE: "WINDOWTITLE" and "STATUS" filters are not supported when querying
+      a remote machine.
+
+Examples:
+    TASKLIST
+    TASKLIST /M
+    TASKLIST /V /FO CSV
+    TASKLIST /SVC /FO LIST
+    TASKLIST /APPS /FI "STATUS eq RUNNING"
+    TASKLIST /M wbem*
+    TASKLIST /S system /FO LIST
+    TASKLIST /S system /U domain\username /FO CSV /NH
+    TASKLIST /S system /U username /P password /FO TABLE /NH
+    TASKLIST /FI "USERNAME ne NT AUTHORITY\SYSTEM" /FI "STATUS eq running"
