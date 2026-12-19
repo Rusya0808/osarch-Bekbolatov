@@ -25,7 +25,7 @@ PING 10.0.2.2 (10.0.2.2) 56(84) bytes of data.
 rtt min/avg/max/mdev = 0.132/0.145/0.159/0.013 ms
 --- ping 8.8.8.8 ---
 ping: connect: Network is unreachable
---- ping google.com (dead end: DNS error caused by missing route) ---
+--- ping google.com (dead end: IPv6 fallback masked missing IPv4 route) ---
 PING google.com (2a00:1450:4001:c1f::8a) 56 data bytes
 64 bytes from bz-in-f138.1e100.net (2a00:1450:4001:c1f::8a): icmp_seq=1 ttl=255 time=145 ms
 64 bytes from bz-in-f138.1e100.net (2a00:1450:4001:c1f::8a): icmp_seq=2 ttl=255 time=157 ms
@@ -45,3 +45,4 @@ network:
         - 10.0.2.15/24
       nameservers:
         addresses: [8.8.8.8]
+
