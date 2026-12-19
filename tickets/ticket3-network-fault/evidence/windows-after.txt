@@ -1,0 +1,61 @@
+=== EVIDENCE: Windows VM after permanent DNS fix ===
+--- ipconfig /all --- 
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : lab02-win11
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-A9-20-F2
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2a03:32c0:4:e4d5:faae:22bf:cb7e:621b(Preferred) 
+   IPv6 Address. . . . . . . . . . . : fd22:c2cb:2eff:c100:795b:7dda:1695:b52(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2a03:32c0:4:e4d5:928:4883:c57b:9858(Preferred) 
+   Temporary IPv6 Address. . . . . . : fd22:c2cb:2eff:c100:928:4883:c57b:9858(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::24af:cd0a:bd1a:8a8f%14(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.8.83(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Sunday, December 20, 2026 12:43:44 AM
+   Lease Expires . . . . . . . . . . : Monday, December 21, 2026 12:43:43 AM
+   Default Gateway . . . . . . . . . : fe80::fee4:aaa6:c4f0:8bd%14
+                                       192.168.8.1
+   DHCP Server . . . . . . . . . . . : 192.168.8.1
+   DHCPv6 IAID . . . . . . . . . . . : 101187623
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-6B-FC-51-08-00-27-A9-20-F2
+   DNS Servers . . . . . . . . . . . : 192.168.8.1
+                                       fe80::fee4:aaa6:c4f0:8bd%14
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+--- ping google.com --- 
+
+Pinging google.com [2a00:1450:4001:c25::66] with 32 bytes of data:
+Reply from 2a00:1450:4001:c25::66: time=108ms 
+Reply from 2a00:1450:4001:c25::66: time=132ms 
+
+Ping statistics for google.com [2a00:1450:4001:c25::66]:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 108ms, Maximum = 132ms, Average = 120ms
+--- nslookup google.com --- 
+Non-authoritative answer:
+Server:  homerouter.cpe
+Address:  192.168.8.1
+
+Name:    google.com
+Addresses:  2a00:1450:4001:c25::66
+  2a00:1450:4001:c25::8a
+  2a00:1450:4001:c25::8b
+  2a00:1450:4001:c25::71
+  142.251.13.100
+  142.251.13.138
+  142.251.13.101
+  142.251.13.102
+  142.251.13.113
+  142.251.13.139

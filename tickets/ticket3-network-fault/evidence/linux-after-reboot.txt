@@ -1,0 +1,24 @@
+=== EVIDENCE: Linux VM after reboot ===
+--- uptime ---
+ 21:47:32 up 4 min,  1 user,  load average: 0.09, 0.48, 0.26
+--- ip route ---
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
+10.0.2.2 dev enp0s3 proto dhcp scope link src 10.0.2.15 metric 100 
+192.168.8.1 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+--- ping 8.8.8.8 ---
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=64 time=149 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=64 time=126 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 126.135/137.530/148.926/11.395 ms
+--- ping google.com ---
+PING google.com (142.251.110.100) 56(84) bytes of data.
+64 bytes from bz-in-f100.1e100.net (142.251.110.100): icmp_seq=1 ttl=64 time=129 ms
+64 bytes from bz-in-f100.1e100.net (142.251.110.100): icmp_seq=2 ttl=64 time=176 ms
+
+--- google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1000ms
+rtt min/avg/max/mdev = 128.893/152.683/176.474/23.790 ms

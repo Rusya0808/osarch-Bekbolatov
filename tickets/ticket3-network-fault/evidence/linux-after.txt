@@ -1,0 +1,33 @@
+=== EVIDENCE: Linux VM after permanent Netplan fix ===
+--- fixed netplan config ---
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    enp0s3:
+      dhcp4: true
+      dhcp6: true
+      match:
+        macaddress: 08:00:27:5b:14:54
+      set-name: enp0s3
+  version: 2
+--- ip route ---
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
+10.0.2.2 dev enp0s3 proto dhcp scope link src 10.0.2.15 metric 100 
+192.168.8.1 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+--- ping 8.8.8.8 ---
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=64 time=134 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=64 time=138 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 134.141/136.152/138.163/2.011 ms
+--- ping google.com ---
+PING google.com (192.178.183.100) 56(84) bytes of data.
+64 bytes from lcfraw-in-f100.1e100.net (192.178.183.100): icmp_seq=1 ttl=64 time=125 ms
+64 bytes from lcfraw-in-f100.1e100.net (192.178.183.100): icmp_seq=2 ttl=64 time=124 ms
+
+--- google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 123.715/124.302/124.890/0.587 ms
