@@ -1,0 +1,107 @@
+﻿=== Windows Scheduled Task ===
+
+
+LastRunTime        : 26.12.2026 17:55:55
+LastTaskResult     : 0
+NextRunTime        : 26.12.2026 17:56:56
+NumberOfMissedRuns : 0
+TaskName           : Lab11-Disk
+TaskPath           : 
+PSComputerName     : 
+
+
+
+
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 370,76        106,07 FileSystem    C:\                                               Windows\system32
+
+
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 370,76        106,07 FileSystem    C:\                                               Windows\system32
+
+
+
+=== Linux Cron ===
+* * * * * /home/rusya/lab11/scripts/tool.sh disk >> /tmp/lab11-disk.log 2>&1
+--- /tmp/lab11-disk.log ---
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M     0  822M   0% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M  4.0K  822M   1% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M  4.0K  822M   1% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M  4.0K  822M   1% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M  4.0K  822M   1% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M  8.0K  822M   1% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              329M  1.1M  328M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  55% /
+tmpfs                              822M     0  822M   0% /dev/shm
+tmpfs                              822M  8.0K  822M   1% /tmp
+/dev/sda2                          2.0G  183M  1.7G  10% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              165M  8.0K  165M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
