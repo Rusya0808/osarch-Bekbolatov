@@ -1,0 +1,135 @@
+Evidence: actual Get-Help invocation, PowerShell 7.4.6 on Linux cloud test machine
+Command: Get-Help ./Build-StaffReport.ps1 -Full
+
+NAME
+    /workspace/scratch/dc88e81cacc7/tickets/ticket4-hr-csv/Build-StaffReport.ps1
+    
+SYNOPSIS
+    Cleans the HR staff export and builds a report by department.
+    
+    
+SYNTAX
+    /workspace/scratch/dc88e81cacc7/tickets/ticket4-hr-csv/Build-StaffReport.ps1 [-InputPath] <String> [-OutputDir] <String> [<CommonParameters>]
+    
+    
+DESCRIPTION
+    Removes duplicate records by normalised email, normalises employee names,
+    department names and hire dates, and retains and flags unrepairable records.
+    Creates staff-clean.csv and staff-report.html in the specified output directory.
+    The input CSV must have EmployeeID, FullName, Email, Department, Position,
+    HireDate and Salary headers. The source file is never modified.
+    
+
+PARAMETERS
+    -InputPath <String>
+        Path to the source CSV.
+        
+        Required?                    true
+        Position?                    1
+        Default value                
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+        
+    -OutputDir <String>
+        Directory for staff-clean.csv and staff-report.html.
+        
+        Required?                    true
+        Position?                    2
+        Default value                
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+        
+    <CommonParameters>
+        This cmdlet supports the common parameters: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable, and OutVariable. For more information, see
+        about_CommonParameters (https://go.microsoft.com/fwlink/?LinkID=113216). 
+    
+INPUTS
+    
+OUTPUTS
+    
+    -------------------------- EXAMPLE 1 --------------------------
+    
+    PS > .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+    
+    
+    
+    
+    
+    
+    
+RELATED LINKS
+
+
+
+Exit code: 0
+
+--- Actual Windows local test (2026-12-26 20:32:18 +03:00) ---
+Windows PowerShell 5.1.22621.4249 on submitter's laptop; not a partner run.
+Command: Get-Help .\Build-StaffReport.ps1 -Full (process ExecutionPolicy Bypass)
+
+╨Ш╨Ь╨п
+    C:\Users\user\Desktop\osarch-Bekbolatov\tickets\ticket4-hr-csv\Build-StaffReport.ps1
+    
+╨Ю╨Я╨Ш╨б╨Р╨Э╨Ш╨Х
+    Cleans the HR staff export and builds a report by department.
+    
+    
+╨б╨Ш╨Э╨в╨Р╨Ъ╨б╨Ш╨б
+    C:\Users\user\Desktop\osarch-Bekbolatov\tickets\ticket4-hr-csv\Build-StaffReport.ps1 [-InputPath] <String> [-OutputDir] <String> [<CommonParameters>]
+    
+    
+╨Ю╨Я╨Ш╨б╨Р╨Э╨Ш╨Х
+    Removes duplicate records by normalised email, normalises employee names,
+    department names and hire dates, and retains and flags unrepairable records.
+    Creates staff-clean.csv and staff-report.html in the specified output directory.
+    The input CSV must have EmployeeID, FullName, Email, Department, Position,
+    HireDate and Salary headers. The source file is never modified.
+    
+
+╨Я╨Р╨а╨Р╨Ь╨Х╨в╨а╨л
+    -InputPath <String>
+        Path to the source CSV.
+        
+        ╨в╤А╨╡╨▒╤Г╨╡╤В╤Б╤П?                   true
+        ╨Я╨╛╨╖╨╕╤Ж╨╕╤П?                     1
+        ╨Ч╨╜╨░╤З╨╡╨╜╨╕╨╡ ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О                
+        ╨Я╤А╨╕╨╜╨╕╨╝╨░╤В╤М ╨▓╤Е╨╛╨┤╨╜╤Л╨╡ ╨┤╨░╨╜╨╜╤Л╨╡ ╨║╨╛╨╜╨▓╨╡╨╣╨╡╤А╨░?false
+        ╨Я╤А╨╕╨╜╨╕╨╝╨░╤В╤М ╨┐╨╛╨┤╤Б╤В╨░╨╜╨╛╨▓╨╛╤З╨╜╤Л╨╡ ╨╖╨╜╨░╨║╨╕?false
+        
+    -OutputDir <String>
+        Directory for staff-clean.csv and staff-report.html.
+        
+        ╨в╤А╨╡╨▒╤Г╨╡╤В╤Б╤П?                   true
+        ╨Я╨╛╨╖╨╕╤Ж╨╕╤П?                     2
+        ╨Ч╨╜╨░╤З╨╡╨╜╨╕╨╡ ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О                
+        ╨Я╤А╨╕╨╜╨╕╨╝╨░╤В╤М ╨▓╤Е╨╛╨┤╨╜╤Л╨╡ ╨┤╨░╨╜╨╜╤Л╨╡ ╨║╨╛╨╜╨▓╨╡╨╣╨╡╤А╨░?false
+        ╨Я╤А╨╕╨╜╨╕╨╝╨░╤В╤М ╨┐╨╛╨┤╤Б╤В╨░╨╜╨╛╨▓╨╛╤З╨╜╤Л╨╡ ╨╖╨╜╨░╨║╨╕?false
+        
+    <CommonParameters>
+        ╨н╤В╨╛╤В ╨║╨╛╨╝╨░╨╜╨┤╨╗╨╡╤В ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨╕╨▓╨░╨╡╤В ╨╛╨▒╤Й╨╕╨╡ ╨┐╨░╤А╨░╨╝╨╡╤В╤А╤Л: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable ╨╕ OutVariable. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П ╤Б╨╝. ╨▓ ╤Б╤В╨░╤В╤М╨╡ 
+        about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216). 
+    
+╨Т╨е╨Ю╨Ф╨Э╨л╨Х ╨Ф╨Р╨Э╨Э╨л╨Х
+    
+╨Т╨л╨е╨Ю╨Ф╨Э╨л╨Х ╨Ф╨Р╨Э╨Э╨л╨Х
+    
+    -------------------------- ╨Я╨а╨Ш╨Ь╨Х╨а 1 --------------------------
+    
+    PS C:\>.\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+    
+    
+    
+    
+    
+    
+    
+╨б╨б╨л╨Ы╨Ъ╨Ш ╨Я╨Ю ╨в╨Х╨Ь╨Х
+
+
+
+
+Exit code: 0

@@ -1,0 +1,40 @@
+Actual portability test: separate Linux cloud test machine, not a human partner.
+Partner-run evidence required by the course is still pending; replace/append with the real partner run before submission.
+PowerShell version and platform:
+
+Name                      Value
+----                      -----
+PSVersion                 7.4.6
+PSEdition                 Core
+GitCommitId               7.4.6
+OS                        Debian GNU/Linux 13 (trixie)
+Platform                  Unix
+PSCompatibleVersions      {1.0, 2.0, 3.0, 4.0…}
+PSRemotingProtocolVersion 2.3
+SerializationVersion      1.1.0.1
+WSManStackVersion         3.0
+
+
+Copied unmodified script and source into a fresh directory with spaces.
+Command: pwsh -NoProfile -File ./Build-StaffReport.ps1 -InputPath "./HR input/staff-raw.csv" -OutputDir "./HR output"
+Rows in: 47
+Duplicates removed: 5
+Rows flagged as unrepairable: 4
+Rows exported: 42
+Clean CSV: /tmp/ticket4 portable test.Cvr7kz/HR output/staff-clean.csv
+HTML report: /tmp/ticket4 portable test.Cvr7kz/HR output/staff-report.html
+Exit code: 0
+CSV is byte-identical to the original run.
+HTML is byte-identical to the original run.
+
+--- Actual Windows local test (2026-12-26 20:32:18 +03:00) ---
+Windows PowerShell 5.1.22621.4249 on submitter's laptop; not a partner run.
+Command: powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+Rows in: 47
+Duplicates removed: 5
+Rows flagged as unrepairable: 4
+Rows exported: 42
+Clean CSV: C:\Users\user\Desktop\osarch-Bekbolatov\tickets\ticket4-hr-csv\output\staff-clean.csv
+HTML report: C:\Users\user\Desktop\osarch-Bekbolatov\tickets\ticket4-hr-csv\output\staff-report.html
+Exit code: 0
+Input SHA-256 unchanged; 47 imported, 42 exported, 4 review rows verified.

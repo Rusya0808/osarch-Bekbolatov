@@ -1,0 +1,10 @@
+Evidence: actual missing-file invocation, PowerShell 7.4.6 on Linux cloud test machine
+Command: pwsh -NoProfile -File ./Build-StaffReport.ps1 -InputPath ./input/not-present.csv -OutputDir ./output
+Input file not found: ./input/not-present.csv
+Exit code: 1
+
+--- Actual Windows local test (2026-12-26 20:32:18 +03:00) ---
+Windows PowerShell 5.1.22621.4249 on submitter's laptop; not a partner run.
+Command: powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .\Build-StaffReport.ps1 -InputPath .\input\not-present.csv -OutputDir .\output
+Input file not found: .\input\not-present.csv
+Exit code: 1
